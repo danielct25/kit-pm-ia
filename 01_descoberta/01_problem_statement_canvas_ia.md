@@ -53,3 +53,22 @@
 *   **Capacidade Chave da IA:** Geração de Linguagem Natural (NLG) a partir de dados estruturados (atributos do produto).
 *   **Por que IA é Essencial?:** A escala (milhares de produtos) torna a escrita manual inviável e cara. A IA pode aprender com dados de performance para otimizar continuamente as descrições.
 *   **Fonte de Dados Necessária:** Atributos dos produtos (cor, material, tamanho), imagens e dados de performance de vendas/conversão de descrições existentes.
+
+---
+
+## Para 2027: sugerir, preparar ou executar?
+
+Antes de fechar o problema, decida quanto a IA vai fazer:
+
+- **Só sugerir:** a pessoa continua executando. Bom quando o erro custa caro.
+- **Preparar para aprovação:** a IA deixa pronto, a pessoa confere e aprova. É o começo mais seguro para a maioria dos casos.
+- **Executar:** a IA faz e registra, com jeito de desfazer. Só com qualidade provada em casos reais.
+
+Responda também:
+
+- Qual é o **custo de um erro** aqui: dinheiro, tempo, confiança, risco legal?
+- A ação pode ser **desfeita**? Em quanto tempo?
+- Quem **aprova** e quanto tempo essa aprovação pode levar sem matar o benefício?
+- Que resultado, medido em número, prova que o problema diminuiu?
+
+Se o custo do erro é alto e não há como desfazer, o problema certo para começar é menor. Reduza até caber numa aprovação humana rápida.

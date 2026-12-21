@@ -79,3 +79,21 @@ Esta seção é crucial para evitar ambiguidades. Seja o mais explícito possív
 | Projeto de Rotulagem | [Product Manager / Analista] | [DD/MM/AAAA] |
 | Pipeline de Limpeza e Pré-processamento | [Cientista de Dados] | [DD/MM/AAAA] |
 | Validação final do dataset de treinamento | [Cientista de Dados / PM] | [DD/MM/AAAA] |
+
+---
+
+## Para 2027: dados também são contexto, permissão e atualidade
+
+Além de treinar modelo, a IA de 2027 lê documentos e sistemas na hora de trabalhar. Para cada fonte, defina:
+
+| Fonte | Para que serve | Quem pode ver | Atualidade necessária | Pode guardar? Por quanto tempo? |
+| :--- | :--- | :--- | :--- | :--- |
+| [ ] | [ ] | [ ] | [tempo real/diária/antiga serve] | [ ] |
+
+Cuidados práticos:
+
+- **Mínimo necessário:** mande só o trecho que a tarefa pede, não a base inteira. Protege dado e reduz custo.
+- **Separação por cliente/área:** um nunca enxerga informação do outro, nem por engano de busca.
+- **Fonte velha avisa:** se a informação passou da validade, a IA diz isso em vez de responder como se fosse nova.
+- **Sem fonte, sem invenção:** faltou informação, ela pede ou para. Nunca completa com suposição.
+- **Dados de teste também são dados:** casos de qualidade devem ter dado pessoal removido ou trocado.

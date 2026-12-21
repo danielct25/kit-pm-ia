@@ -88,3 +88,22 @@
 
 *   **Próximos Passos:**
     *   [Liste as ações a serem tomadas com base na decisão.]
+
+---
+
+## Para 2027: qualidade primeiro, A/B depois
+
+Teste A/B compara comportamento de usuário; ele não prova que a IA acerta. A ordem segura é:
+
+1. **Testes de qualidade** em casos reais aprovados (veja `03_plano_de_testes_de_qualidade.md`).
+2. **Piloto pequeno** com aprovação humana e acompanhamento próximo.
+3. **A/B ou liberação gradual**, medindo resultado e também os sinais de proteção abaixo.
+
+Sinais de proteção para acompanhar junto, com limite de parada escrito antes:
+
+- taxa de correção e de rejeição por quem aprova;
+- erros imperdoáveis e reclamações;
+- custo por tarefa bem feita;
+- tempo de aprovação humana.
+
+Se o resultado sobe mas a confiança cai, não é vitória. Pare, entenda e ajuste.

@@ -128,3 +128,16 @@ Gere um rascunho de um Product Requirements Document (PRD) para esta feature, us
 - **4. Experiência do Usuário (UX) com IA** (Como o usuário vê a flag? O que acontece quando ele clica? Como ele dá feedback se a IA errou?)
 - **5. Riscos e Mitigações** (Técnicos, de Produto, Éticos)
 ```
+
+---
+
+## Para 2027: do prompt solto ao contexto completo
+
+Prompt continua útil, mas sozinho ele envelheceu. O pedido que funciona em 2027 junta objetivo, contexto, limites, ferramentas, formato e critério de aceite — o modelo completo está em `02_contexto_e_pedido_ao_agente.md`, nesta mesma pasta.
+
+Regras rápidas para qualquer prompt deste kit:
+
+- Diga o **resultado** e para quem, antes de pedir a tarefa.
+- Aponte as **fontes permitidas** e proíba inventar o que não estiver nelas.
+- Escreva o **formato** da entrega e como uma pessoa confere se ficou bom.
+- Guarde os prompts importantes com **versão e data**; mudou, teste de novo.

@@ -82,3 +82,16 @@
 
 *   **Próximos Passos:**
     *   [Ex: Usar o log das conversas como o primeiro dataset para treinar um modelo de classificação de intenção.]
+
+---
+
+## Para 2027: simule o agente e a aprovação
+
+No Mágico de Oz de 2027, a pessoa por trás da cortina simula duas coisas: o agente executando e o momento de aprovação.
+
+- Entregue o resultado **como o agente entregaria**: resumo, fontes, o que vai mudar e o botão de aprovar/corrigir.
+- Meça quanto tempo a pessoa leva para aprovar e o que ela procura antes de confiar.
+- Inclua de propósito um caso incerto e um caso que deve ser recusado. Observe se o limite é entendido e respeitado.
+- Pergunte ao final: “O que faria você deixar isso executar sozinho um dia? O que nunca deixaria?”
+
+A resposta desenha o nível de autonomia certo para lançar — nem tímido demais, nem corajoso demais.
