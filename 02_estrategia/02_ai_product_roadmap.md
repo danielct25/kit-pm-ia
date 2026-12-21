@@ -51,3 +51,16 @@
 *   **[Lançado]** Disponível para clientes
 *   **[Pausado]** Em espera
 *   **[Cancelado]** Descontinuado
+
+---
+
+## Para 2027: roadmap por confiança provada, não por novidade
+
+Organize a evolução em degraus. Só suba quando o degrau atual estiver provado:
+
+1. **Sugerir bem** — qualidade medida em casos reais, usuário usando.
+2. **Preparar para aprovação** — aprovação rápida, correção fácil, custo conhecido.
+3. **Executar o reversível** — registro completo, desfazer simples, incidente tratado.
+4. **Ampliar com calma** — mais usuários, mais tarefas ou mais autonomia, um passo por vez.
+
+Para cada item do roadmap, escreva: resultado esperado, teste de qualidade que prova, custo estimado por tarefa e quem aprova a subida de degrau. Item sem essas quatro respostas é desejo, não roadmap.

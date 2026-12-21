@@ -56,3 +56,17 @@
 *   **Jornada do Usuário:** A lista de recomendações aparece na tela inicial do aplicativo.
 *   **Tratamento de Erros:** Se o usuário não gostar de uma recomendação, ele pode marcar "Não tenho interesse" para refinar o modelo.
 *   **Feedback Loop:** As avaliações e o comportamento de assistir (ou não) aos filmes recomendados são usados para retreinar o modelo.
+
+---
+
+## Para 2027: a oportunidade é uma tarefa, não um modelo
+
+Modelo novo aparece toda semana; tarefa dolorosa e frequente é o ativo raro. Avalie a oportunidade assim:
+
+- **Frequência × dor:** quantas vezes por semana essa tarefa acontece e quanto ela custa hoje?
+- **Resultado conferível:** dá para saber, sem discussão, se ficou bem feito?
+- **Limite possível:** dá para começar só sugerindo ou preparando para aprovação?
+- **Dados e permissão:** as informações necessárias existem e podem ser usadas com segurança?
+- **Conta inicial:** valor de uma tarefa bem feita é maior que o custo estimado de operar? (Detalhe em `05_lancamento/03_custo_preco_e_retorno.md`.)
+
+Desconfie de oportunidade que só funciona com autonomia total desde o dia um. Oportunidade boa aceita começar pequena e provar valor.

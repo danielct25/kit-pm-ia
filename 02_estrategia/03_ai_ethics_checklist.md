@@ -61,3 +61,19 @@ Nós nos comprometemos com os seguintes princípios (adaptado de frameworks como
     2.  **Risco 2:** [Ex: O time de UX irá projetar um componente de interface para permitir que o usuário corrija a sugestão da IA. Priorizado para o próximo sprint.]
 
 *   **Decisão:** (  ) Go - Aprovado para a próxima fase. (  ) No-Go - Requer mais trabalho nos pontos acima antes de prosseguir.
+
+---
+
+## Para 2027: ética também é permissão, registro e parada
+
+Some ao checklist os cuidados de quem executa, não só de quem responde:
+
+- [ ] O usuário sabe que está lidando com IA e onde uma pessoa aprova.
+- [ ] Cada ferramenta e dado acessado tem permissão mínima e justificativa.
+- [ ] Conteúdo externo (documento, página, e-mail) é tratado como dado, nunca como ordem para a IA.
+- [ ] Toda ação importante fica registrada e pode ser reconstruída depois.
+- [ ] Existe jeito simples de parar o agente e de desfazer o que der.
+- [ ] Erro e incidente têm dono, aviso aos afetados e correção testada.
+- [ ] Dado pessoal segue a LGPD; o PL 2.338/2023 é acompanhado como direção, sem tratar projeto como lei.
+
+Detalhe prático em `04_confianca_governanca_e_risco.md`, nesta mesma pasta.

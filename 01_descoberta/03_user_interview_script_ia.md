@@ -55,3 +55,18 @@
 *   **Resumo:** "Isso foi extremamente útil. Só para recapitular, entendi que o maior desafio é [resumir o principal problema] e que uma solução que pudesse [resumir o principal benefício] seria muito valiosa."
 *   **Próximos Passos:** "Suas ideias foram ótimas e nos ajudarão muito. Podemos entrar em contato novamente no futuro, quando tivermos algo mais concreto para mostrar?"
 *   **Agradecimento:** "Muito obrigado novamente pelo seu tempo e por compartilhar sua experiência conosco."
+
+---
+
+## Para 2027: pergunte sobre delegação e confiança
+
+Além do problema, descubra onde a pessoa aceita ajuda da IA — e onde ela faz questão de decidir:
+
+- “Que parte do seu trabalho você delegaria hoje, sem pensar duas vezes? Por quê?”
+- “Que parte você nunca delegaria? O que poderia dar errado?”
+- “Se a IA deixasse tudo pronto para você só aprovar, o que você precisaria ver para aprovar rápido?”
+- “Conte uma vez em que uma automação errou com você. O que quebrou: o resultado ou a confiança?”
+- “Se ela errar, como você quer ser avisado e como quer corrigir?”
+- “Quanto tempo de conferência ainda vale a pena, comparado a fazer você mesmo?”
+
+Anote as palavras exatas sobre confiança e medo. Elas viram limite, tela de aprovação e critério de qualidade depois.

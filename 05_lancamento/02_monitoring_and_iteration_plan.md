@@ -69,3 +69,20 @@ Este é um backlog vivo de ideias para melhorar a feature, alimentado por dados 
     *   **Melhorias Menores (ex: modelo um pouco mais preciso):** Geralmente não requerem comunicação. O produto simplesmente fica melhor.
     *   **Melhorias Maiores (ex: nova capacidade, mudança na UX):** Anunciar via notas de lançamento (release notes), posts no blog, ou notificações no aplicativo.
     *   O objetivo é reforçar a percepção de que o produto está constantemente evoluindo e ficando mais inteligente.
+
+---
+
+## Para 2027: acompanhe a tarefa, não só o modelo
+
+Some aos dashboards os sinais de quem executa trabalho de verdade:
+
+| Sinal | Por que importa | Alerta quando |
+| :--- | :--- | :--- |
+| Tarefas concluídas sem refazer | É o resultado que o usuário sente | Cair [ ] pontos na semana |
+| Correções e rejeições de quem aprova | Mostra onde a confiança quebra | Subir acima de [ ]% |
+| Tempo de aprovação humana | Aprovação lenta mata o benefício | Passar de [ ] minutos |
+| Custo por tarefa bem feita | Protege margem e preço | Passar de R$ [ ] |
+| Incidentes e quase-erros | Antecipa dano maior | Qualquer erro imperdoável |
+| Amostra de qualidade da semana | Confere acerto no uso real | Nota abaixo do mínimo |
+
+Ritual semanal curto: olhar esses sinais, escolher **uma** melhoria e registrar a decisão. Erro real vira caso de teste. Incidente segue o plano de `02_estrategia/04_confianca_governanca_e_risco.md`, incluindo parar ou reduzir autonomia sem esperar reunião.

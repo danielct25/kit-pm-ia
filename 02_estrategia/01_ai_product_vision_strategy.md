@@ -57,3 +57,16 @@ Listar explicitamente as áreas ou features que decidimos não abordar no futuro
 *   Não vamos construir uma rede social de vídeo.
 *   Não vamos focar em efeitos especiais de nível cinematográfico (VFX).
 *   Não vamos construir um aplicativo de edição para desktop.
+
+---
+
+## Para 2027: visão de autonomia com confiança
+
+Inclua na visão, em linguagem que qualquer pessoa da empresa entenda:
+
+- **Que trabalho** a IA vai assumir nos próximos 12 meses, tarefa por tarefa.
+- **Até onde** ela pode ir sozinha em cada tarefa, e onde uma pessoa sempre aprova.
+- **Que confiança** queremos construir: acerto medido, erro assumido rápido, limite respeitado.
+- **O que não faremos**, mesmo que a tecnologia permita: [liste sem vergonha].
+
+Estratégia boa em 2027 não promete “IA em tudo”. Promete poucas tarefas importantes, bem feitas, com dono e número acompanhando.

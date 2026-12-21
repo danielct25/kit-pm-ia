@@ -79,3 +79,32 @@ Esta é a seção mais crítica para o alinhamento com a equipe de Machine Learn
 *   Links para protótipos de design (Figma).
 *   Links para dashboards de métricas (Looker, Tableau).
 *   Links para documentação técnica relacionada.
+
+---
+
+## Para 2027: requisitos do agente, da qualidade e da conta
+
+Quando a feature executa tarefas, acrescente ao PRD:
+
+### O que o agente pode e não pode fazer
+
+- Ações permitidas, uma a uma, com nível de autonomia: [link para o Canvas do Agente]
+- Lista do “nunca pode fazer”: [ ]
+- Aprovações humanas: quem, vendo o quê, em quanto tempo: [ ]
+- Jeito de parar e de desfazer: [ ]
+
+### Qualidade antes do lançamento
+
+- Casos reais de teste e nota mínima: [link para o Plano de Testes de Qualidade]
+- Erros imperdoáveis: [ ]
+- Quem assina a liberação: [ ]
+
+### Custo e operação
+
+- Custo estimado por tarefa bem feita: R$ [ ]
+- Limite de gasto e alerta: [ ]
+- O que acontece quando ferramenta, fonte ou modelo falhar: [ ]
+
+### Critérios de aceite conferíveis
+
+Escreva como uma pessoa confere, sem depender de opinião: “Dado [caso], o agente entrega [resultado], sem [erro proibido], em até [tempo], custando até R$ [ ].”

@@ -82,3 +82,13 @@
 | Produção de Vídeo | [Ex: R$ 5.000] |
 | Ferramentas/Software | [Ex: R$ 2.000] |
 | **Total** | **[Ex: R$ 17.000]** |
+
+---
+
+## Para 2027: lance confiança, não só novidade
+
+- **Prometa o que foi provado:** tarefa, público e resultado medidos no piloto. Nada de “revoluciona tudo”.
+- **Mostre o limite:** o que a IA não faz e onde uma pessoa aprova. Limite claro vende para quem tem medo de perder controle.
+- **Comece por quem sente a dor:** poucos clientes, acompanhamento próximo, referência real depois.
+- **Preço combina com valor:** incluso, por usuário, por uso ou por resultado — com limite justo e consumo visível (veja `03_custo_preco_e_retorno.md`).
+- **Prepare suporte para o erro:** canal rápido, resposta honesta e correção visível. O primeiro erro bem tratado constrói mais confiança que dez acertos silenciosos.

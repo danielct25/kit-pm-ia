@@ -32,3 +32,17 @@
     *   **Efeito de Rede de Dados:** O produto fica mais inteligente a cada novo usuário (Ex: Waze, Google Search). Quanto mais pessoas usam, melhores os dados, melhor o modelo, melhor o produto, o que atrai mais usuários.
     *   **Dados Proprietários:** Você tem acesso a um conjunto de dados único e valioso que ninguém mais tem.
     *   **Talento de Classe Mundial:** Sua equipe de pesquisa é capaz de criar algoritmos fundamentalmente novos (difícil de sustentar).
+
+---
+
+## Para 2027: onde está a vantagem que dura
+
+Modelo de IA, sozinho, virou commodity: concorrente aluga o mesmo. No canvas, deixe explícito o que é difícil de copiar:
+
+- **Contexto:** conhecimento do cliente, do processo e das regras que só você tem organizado.
+- **Dados com permissão:** fontes próprias, atualizadas e usadas com consentimento.
+- **Lugar no trabalho:** estar dentro do fluxo onde a tarefa já acontece.
+- **Confiança provada:** histórico de acerto, aprovação fácil e erro bem tratado.
+- **Custo menor por tarefa:** operação enxuta que permite preço ou margem melhor.
+
+Se a vantagem escrita for só “usamos IA”, o canvas ainda não encontrou a vantagem.
