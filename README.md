@@ -33,8 +33,18 @@ kit-pm-ia/
 ├── 03_definicao/           # Definition — Traduzir em requisitos
 ├── 04_validacao/           # Validation — Testar hipóteses
 ├── 05_lancamento/          # Launch — Go-to-Market e pós-lançamento
-└── 06_prompts/             # Prompts úteis para o dia a dia do PM
+├── 06_prompts/             # Prompts úteis para o dia a dia do PM
+├── archive/
+│   ├── README.md           # Marca legacy_docx/ como DEPRECATED
+│   └── legacy_docx/        # DEPRECATED — duplicatas históricas em .docx
+├── CHANGELOG.md            # Histórico de versões do kit
+├── LICENSE                 # Licença MIT
+└── README.md               # Este arquivo
 ```
+
+> **Fonte única:** os templates ativos são os arquivos Markdown (`.md`) em `01_descoberta/`–`06_prompts/`. Os `.docx` em `archive/legacy_docx/` são duplicatas históricas e estão **`DEPRECATED`** — mantidos apenas para referência (veja [`archive/README.md`](./archive/README.md)).
+>
+> Este kit pode ser usado de forma **independente**, como caixa de ferramentas do PM, ou **integrado ao fluxo AI-SDLC do [Orkestra OS](https://github.com/danielct25/orkestra-os)**, em que cada template alimenta a etapa correspondente da esteira agêntica de produto — da descoberta ao lançamento.
 
 ---
 
